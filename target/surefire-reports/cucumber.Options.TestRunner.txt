@@ -1,0 +1,16 @@
+-------------------------------------------------------------------------------
+Test set: cucumber.Options.TestRunner
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 6.980 s <<< FAILURE! -- in cucumber.Options.TestRunner
+Validating place API's.verify deletePlace API -- Time elapsed: 5.942 s <<< FAILURE!
+java.lang.AssertionError: 
+1 expectation failed.
+Expected status code <200> but was <404>.
+
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:516)
+	at io.restassured.internal.ResponseSpecificationImpl.validate(ResponseSpecificationImpl.groovy:105)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.spec(ValidatableResponseOptionsImpl.java:288)
+	at stepDefinitions.stepDefnition.user_calls_with_http_request(stepDefnition.java:61)
+	at stepDefinitions.stepDefnition.verify_place_id_created_maps_to_using(stepDefnition.java:85)
+	at stepDefinitions.Hooks.beforeScenario(Hooks.java:17)
+
